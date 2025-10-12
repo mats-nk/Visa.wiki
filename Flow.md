@@ -1,7 +1,7 @@
-## First time use:
+## First use or Factory reset:
 
 - Create a WiFi access point that a device can connect to.
-- After connecting a device and a web browser to `visa` configure:
+- Connect a Web client to `visa` and configure:
   - WiFi network
   - Street address, city and country or geo coordinates for weather data
   - Display hardware, type of module and number of modules
