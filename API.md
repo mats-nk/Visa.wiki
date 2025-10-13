@@ -2,7 +2,7 @@
 
 ## Address -> Geo Coordinates
 
-https://nominatim.openstreetmap.org/search?q=Hj%C3%A4rtstensv%C3%A4gen%205,%20Kungs%C3%A4ngen&format=json
+https://nominatim.openstreetmap.org/search?q=Kungsv%C3%A4gen%205,%20Kungs%C3%A4ngen&format=json
 
 ```yaml
 [{"place_id":395759605,"licence":"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright","osm_type":"node","osm_id":12467232012,"lat":"59.4941636","lon":"17.7377017","class":"place","type":"house","place_rank":30,"importance":5.522468909738335e-05,"addresstype":"place","name":"","display_name":"5, Hjärtstensvägen, Lärksoppen, Brunna, Kungsängen, Upplands-Bro kommun, Stockholms län, 196 36, Sverige","boundingbox":["59.4941136","59.4942136","17.7376517","17.7377517"]}]
