@@ -10,6 +10,10 @@ The other goal is to reduce the need to register to get a API key and the goal i
 
 ## Interesting libraries / API sources
 
+### Address to Geo coordonates
+https://nominatim.openstreetmap.org/search?q=<street address, city, country>&format=json
+
+
 ### Weather data
 - [Open Meteo](https://open-meteo.com/en/docs)
 
